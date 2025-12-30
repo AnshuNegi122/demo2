@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interno | Modern Interior Design Studio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#CDA274',       /* The "Gold" accent */
+                        primaryHover: '#b68c60',
+                        secondary: '#292F36',     /* Dark Charcoal Text */
+                        background: '#F4F0EC',    /* Off-white background */
+                        textGray: '#4D5053',
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'serif'],
+                        sans: ['"Jost"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'xl-custom': '4rem', /* For that specific rounded corner look */
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <script src="https://unpkg.com/heroicons@2.0.18/24/outline/index.js"></script>
+</head>
+<body class="font-sans text-textGray antialiased">
+
+    <header class="bg-white sticky top-0 z-50 shadow-sm transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 22h20L12 2zm0 4l6 14H6l6-14z"/></svg>
+                <span class="text-3xl font-serif text-secondary">Interno</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-lg font-medium text-secondary">
+                <a href="#home" class="hover:text-primary transition-colors">Home</a>
+                <a href="#about" class="hover:text-primary transition-colors">About Us</a>
+                <a href="#services" class="hover:text-primary transition-colors">Services</a>
+                <a href="#projects" class="hover:text-primary transition-colors">Project</a>
+                <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden text-secondary focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-t border-gray-100 flex-col items-center py-8 gap-6 text-lg font-medium text-secondary transition-all">
+            <a href="#home" class="mobile-link hover:text-primary">Home</a>
+            <a href="#about" class="mobile-link hover:text-primary">About Us</a>
+            <a href="#services" class="mobile-link hover:text-primary">Services</a>
+            <a href="#projects" class="mobile-link hover:text-primary">Project</a>
+            <a href="#contact" class="mobile-link hover:text-primary">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative container mx-auto px-4 lg:px-6 py-6">
+            <div class="relative w-full h-[600px] md:h-[750px] rounded-[3rem] overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" 
+                     alt="Modern Interior" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                
+                <div class="absolute top-1/2 left-6 md:left-12 lg:left-20 transform -translate-y-1/2 bg-white/90 backdrop-blur-sm p-8 md:p-12 rounded-tr-[3rem] max-w-md md:max-w-lg shadow-xl">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif text-secondary leading-tight mb-4">
+                        Let Your Home Be Unique
+                    </h1>
+                    <p class="text-lg md:text-xl mb-8 text-textGray">
+                        There are many variations of the passages of lorem Ipsum from available, majority.
+                    </p>
+                    <a href="#projects" class="inline-flex items-center gap-2 bg-secondary text-white px-8 py-4 rounded-xl shadow-lg hover:bg-primary transition-colors duration-300 group/btn">
+                        <span>Get Started</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-primary group-hover/btn:text-white transition-colors">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center p-8 rounded-3xl hover:bg-background transition-colors duration-300 group cursor-pointer">
+                        <h3 class="text-2xl font-serif text-secondary mb-4">Project Plan</h3>
+                        <p class="mb-8 text-lg">There are many variations of the passages of lorem Ipsum from available, majority.</p>
+                        <a href="#" class="flex justify-center items-center gap-2 font-semibold text-secondary group-hover:text-primary transition-colors">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+                        </a>
+                    </div>
+                    <div class="text-center p-8 rounded-3xl hover:bg-background transition-colors duration-300 group cursor-pointer">
+                        <h3 class="text-2xl font-serif text-secondary mb-4">Interior Work</h3>
+                        <p class="mb-8 text-lg">There are many variations of the passages of lorem Ipsum from available, majority.</p>
+                        <a href="#" class="flex justify-center items-center gap-2 font-semibold text-secondary group-hover:text-primary transition-colors">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+                        </a>
+                    </div>
+                    <div class="text-center p-8 rounded-3xl hover:bg-background transition-colors duration-300 group cursor-pointer">
+                        <h3 class="text-2xl font-serif text-secondary mb-4">Realization</h3>
+                        <p class="mb-8 text-lg">There are many variations of the passages of lorem Ipsum from available, majority.</p>
+                        <a href="#" class="flex justify-center items-center gap-2 font-semibold text-secondary group-hover:text-primary transition-colors">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-background/30">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div class="lg:w-1/2 order-2 lg:order-1">
+                        <h2 class="text-4xl md:text-5xl font-serif text-secondary mb-8">We Create The Art Of Stylish Living</h2>
+                        <p class="text-lg mb-8 leading-relaxed">
+                            It is a long established fact that a reader will be distracted by the of readable content of a page when lookings at its layouts the points of using that it has a more-or-less normal.
+                        </p>
+                        
+                        <div class="flex items-center gap-6 mb-8">
+                            <div class="w-16 h-16 rounded-full bg-background flex items-center justify-center text-primary">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-bold text-secondary text-lg">012345678</p>
+                                <p class="text-textGray">Call Us Anytime</p>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="inline-block bg-secondary text-white px-8 py-4 rounded-xl shadow-lg hover:bg-primary transition-colors duration-300">
+                            Get Free Estimate
+                        </a>
+                    </div>
+
+                    <div class="lg:w-1/2 order-1 lg:order-2">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1000&auto=format&fit=crop" 
+                             alt="Stylish Interior" 
+                             class="w-full h-[500px] object-cover rounded-tr-[5rem] rounded-bl-[5rem] shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-background rounded-[3rem] mx-4 lg:mx-6 my-10">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-serif text-secondary mb-12">What the People Thinks<br>About Us</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-3xl text-left shadow-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" class="w-16 h-16 rounded-full object-cover" alt="User">
+                            <div>
+                                <h4 class="font-serif text-xl text-secondary">Nattasha Mith</h4>
+                                <p class="text-sm">Sydney, USA</p>
+                            </div>
+                        </div>
+                        <p class="italic text-textGray">"Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been."</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-3xl text-left shadow-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" class="w-16 h-16 rounded-full object-cover" alt="User">
+                            <div>
+                                <h4 class="font-serif text-xl text-secondary">Raymond Galario</h4>
+                                <p class="text-sm">Sydney, Australia</p>
+                            </div>
+                        </div>
+                        <p class="italic text-textGray">"Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been scrambled it to make a type book."</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-3xl text-left shadow-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop" class="w-16 h-16 rounded-full object-cover" alt="User">
+                            <div>
+                                <h4 class="font-serif text-xl text-secondary">Benny Roll</h4>
+                                <p class="text-sm">Sydney, New York</p>
+                            </div>
+                        </div>
+                        <p class="italic text-textGray">"Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been scrambled."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-4xl md:text-5xl font-serif text-secondary mb-4">Follow Our Projects</h2>
+                    <p class="text-lg">It is a long established fact that a reader will be distracted by the of readable content of page lookings at its layouts points.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16">
+                    <div class="group cursor-pointer">
+                        <div class="overflow-hidden rounded-tr-[4rem] mb-6">
+                            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1000&auto=format&fit=crop" 
+                                 class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-110" alt="Project">
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h3 class="text-2xl font-serif text-secondary">Modern Kitchen</h3>
+                                <p class="text-textGray">Decor / Artchitecture</p>
+                            </div>
+                            <button class="w-12 h-12 rounded-full bg-background flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="group cursor-pointer">
+                        <div class="overflow-hidden rounded-tl-[4rem] mb-6">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1000&auto=format&fit=crop" 
+                                 class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-110" alt="Project">
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h3 class="text-2xl font-serif text-secondary">Minimalist Bedroom</h3>
+                                <p class="text-textGray">Decor / Artchitecture</p>
+                            </div>
+                            <button class="w-12 h-12 rounded-full bg-background flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="group cursor-pointer">
+                        <div class="overflow-hidden rounded-br-[4rem] mb-6">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1000&auto=format&fit=crop" 
+                                 class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-110" alt="Project">
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h3 class="text-2xl font-serif text-secondary">Classic Living</h3>
+                                <p class="text-textGray">Decor / Artchitecture</p>
+                            </div>
+                            <button class="w-12 h-12 rounded-full bg-background flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="group cursor-pointer">
+                        <div class="overflow-hidden rounded-bl-[4rem] mb-6">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1000&auto=format&fit=crop" 
+                                 class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-110" alt="Project">
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h3 class="text-2xl font-serif text-secondary">Modern Study</h3>
+                                <p class="text-textGray">Decor / Artchitecture</p>
+                            </div>
+                            <button class="w-12 h-12 rounded-full bg-background flex items-center justify-center text-secondary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-background/30">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-primary gap-8 text-center" id="counter-section">
+                    <div class="p-4">
+                        <h3 class="text-5xl md:text-6xl font-serif text-primary mb-2 count-up" data-target="12">0</h3>
+                        <p class="text-secondary text-lg">Years Of Experience</p>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-5xl md:text-6xl font-serif text-primary mb-2 count-up" data-target="85">0</h3>
+                        <p class="text-secondary text-lg">Success Projects</p>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-5xl md:text-6xl font-serif text-primary mb-2 count-up" data-target="15">0</h3>
+                        <p class="text-secondary text-lg">Active Projects</p>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-5xl md:text-6xl font-serif text-primary mb-2 count-up" data-target="95">0</h3>
+                        <p class="text-secondary text-lg">Happy Customers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="bg-secondary rounded-[3rem] p-12 md:p-20 text-center text-white">
+                    <h2 class="text-4xl md:text-5xl font-serif mb-4">Wanna join the interno?</h2>
+                    <p class="mb-8 text-lg opacity-90">It is a long established fact will be distracted.</p>
+                    <a href="#contact" class="inline-flex items-center gap-2 bg-primary text-white px-8 py-4 rounded-xl shadow-lg hover:bg-white hover:text-primary transition-all duration-300">
+                        Contact With Us
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white pt-20 pb-10" id="contact">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-12 mb-16">
+                <div class="lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 22h20L12 2zm0 4l6 14H6l6-14z"/></svg>
+                        <span class="text-3xl font-serif text-secondary">Interno</span>
+                    </a>
+                    <p class="text-textGray mb-6">It is a long established fact that a reader will be distracted lookings.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-secondary hover:text-primary"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                        <a href="#" class="text-secondary hover:text-primary"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-xl text-secondary mb-6">Pages</h4>
+                    <ul class="space-y-4 text-textGray">
+                        <li><a href="#about" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#projects" class="hover:text-primary transition-colors">Our Projects</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Our Team</a></li>
+                        <li><a href="#contact" class="hover:text-primary transition-colors">Contact Us</a></li>
+                        <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-xl text-secondary mb-6">Services</h4>
+                    <ul class="space-y-4 text-textGray">
+                        <li><a href="#" class="hover:text-primary transition-colors">Kitchen</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Living Area</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Bathroom</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Dining Hall</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Bedroom</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-serif text-xl text-secondary mb-6">Contact</h4>
+                    <ul class="space-y-4 text-textGray">
+                        <li class="flex gap-2">
+                            <span>55 East Birchwood Ave. Brooklyn, New York 11201</span>
+                        </li>
+                        <li><a href="mailto:contact@interno.com" class="hover:text-primary">contact@interno.com</a></li>
+                        <li><a href="tel:1234567890" class="hover:text-primary">(123) 456 - 7890</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-8 text-center text-textGray">
+                <p>Copyright © Interno | Designed by Victorflow</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    
+    // --- Mobile Menu Toggle ---
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+        menu.classList.toggle('flex');
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.add('hidden');
+            menu.classList.remove('flex');
+        });
+    });
+
+
+    // --- Animated Statistics Counter ---
+    const counters = document.querySelectorAll('.count-up');
+    const speed = 200; // The lower the slower
+
+    const animateCounters = () => {
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                
+                // Lower inc to slow and higher to slow
+                const inc = target / speed;
+
+                if (count < target) {
+                    // Add inc to count and output in counter
+                    counter.innerText = Math.ceil(count + inc);
+                    // Call function every ms
+                    setTimeout(updateCount, 30);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        });
+    };
+
+    // Trigger animation when the section is in view
+    let hasAnimated = false;
+    const statsSection = document.getElementById('counter-section');
+
+    const onScroll = () => {
+        if (!hasAnimated && statsSection) {
+            const sectionTop = statsSection.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (sectionTop < windowHeight - 50) {
+                animateCounters();
+                hasAnimated = true;
+                window.removeEventListener('scroll', onScroll);
+            }
+        }
+    };
+
+    window.addEventListener('scroll', onScroll);
+});
+    </script>
+</body>
+</html> 
